@@ -4,4 +4,4 @@ Additional configuration can be done to a service by creating a file with the sa
 
 Below is a list of all supported services. This list will expand as new services are added. It should be noted that only services I am aware of are posted here. If you wrote a service either send a pull-request or notify me of it's location and I'll update the list!
 
-* [Twitter](#)
+* [Twitter](https://github.com/septor/tumult/wiki/Service:-Twitter)
