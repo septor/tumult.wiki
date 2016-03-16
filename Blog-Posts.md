@@ -15,7 +15,7 @@ description = "A short description of your blog post."
 ---
 ```
 
-The `title` and `description` must be in double quotes, but the content and length of them do not matter. After this block of code, you are free to use any content you wish. Simply format it using Markdown and you're all set! Once you have everything typed up, save your file in the following format: `YYYY-MM-DD_example_title.md` The date must be in that format and you need to split the date and remaining text with an underscore. The file format, currently, must be `.md` but this will change to support: `.markdown`, `.mkd`, and `.md` in the future.
+The `title` and `description` must be in double quotes, but the content and length of them do not matter. After this block of code, you are free to use any content you wish. Simply format it using Markdown and you're all set! Once you have everything typed up, save your file in the following format: `YYYY-MM-DD_example_title.md` The date must be in that format and you need to split the date and remaining text with an underscore. The file format can be any GitHub supported Markdown extension: `.markdown, .mdown, .mkdn, .mkd, .md`
 
 You can configure how the date is displayed when called in theme styles by editing the `TUMULT_POST_DATEFORMAT` constant in `config/master.php`. You must use parameters that work with the PHP date() function and using time based parameters will probably not function as you desire.
 
