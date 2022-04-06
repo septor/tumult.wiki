@@ -16,7 +16,7 @@ const TUMULT_SOCIALDRINKS = [
 
 ## Additional Configuration
 
-You can customize the Last.fm service even farther by creating a `lastfm.php` file and placing it inside the `config` directory. If you go this route you currently need to define **all** of the below constants otherwise the unconfigured bits will return blank. Here's an example `lastfm.php` file using the fallback defaults:
+You can customize the Last.fm service even farther by creating a `lastfm.php` file and placing it inside the `config` directory. Here's an example `lastfm.php` file using the fallback defaults:
 
 ```
 <?php
@@ -25,5 +25,6 @@ You can customize the Last.fm service even farther by creating a `lastfm.php` fi
  * For contributions, copyrights, and more view the `docs` folder.
  */
 
-define('LASTFM_TRACKCOUNT', 5); // number of tracks to display
+define('LASTFM_RECENTTRACKCOUNT', 5); // number of recent tracks to display
+define('LASTFM_LOVEDTRACKCOUNT', 5); // number of loved tracks to display
 ```
