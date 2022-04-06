@@ -16,7 +16,7 @@ const TUMULT_SOCIALDRINKS = [
 
 ## Additional Configuration
 
-You can customize the Last.fm service even farther by creating a `lastfm.php` file and placing it inside the `config` directory. Here's an example `lastfm.php` file using the fallback defaults:
+You can customize the Last.fm service even farther by creating a `lastfm.php` file and placing it inside the `config` directory. You can override one, some, or all of the defaults. Here's an example `lastfm.php` using the fallback defaults:
 
 ```
 <?php
