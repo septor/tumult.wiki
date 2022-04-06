@@ -19,7 +19,7 @@ const TUMULT_SOCIALDRINKS = [
 
 ## Additional Configuration
 
-You can customize the Twitter service even farther by creating a `twitter.php` file and placing it inside the `config` directory. If you go this route you currently need to define **all** of the below constants otherwise the unconfigured bits will return blank. Here's an example `twitter.php` file using the fallback defaults:
+You can customize the Twitter service even farther by creating a `twitter.php` file and placing it inside the `config` directory. You can override one, some, or all of the defaults. Here's an example `twitter.php` using the fallback defaults:
 
 ```
 <?php
