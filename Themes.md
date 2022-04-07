@@ -19,7 +19,7 @@ If displaying all of your services in one place isn't ideal, you can split them 
 
 ## styles.php
 
-This is where you define all the styles for each aspect of Tumult. Core styles as well as styles created for services all go here.
+This is where you define all the styles for each aspect of Tumult. Core styles as well as styles created for services all go here. More detailed information on each acceptable style can be found [here](https://github.com/septor/tumult/wiki/Themes:-Styles) or on a service's respective wiki article.
 
 ## settings.php
 
