@@ -1,6 +1,6 @@
 * [Home](https://github.com/septor/tumult/wiki/)
     * [Blog Posts](https://github.com/septor/tumult/wiki/Blog-Posts)
-* [Themes](https://github.com/septor/tumult/wiki/)
+* [Themes](https://github.com/septor/tumult/wiki/Themes)
     * [Styles](https://github.com/septor/tumult/wiki/Themes:-Styles)
 * [Services](https://github.com/septor/tumult/wiki/Services)
     * [Twitter](https://github.com/septor/tumult/wiki/Service:-Twitter)
