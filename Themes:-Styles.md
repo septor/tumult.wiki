@@ -13,5 +13,17 @@ This is how you stylize your blog posts.
 It converts the following shortcodes into content from the blog post:
 
 * `{{title}}` - The blog post's title.
-* `{{title}}` - The blog post's title.
-* `{{title}}` - The blog post's title.
+* `{{description}}` - The blog post's description.
+* `{{content}}` - The blog post's content, everything under the post definitions.
+* `{{created}}` - The date (as gathered from the file name) the blog post was created.
+* `{{updated}}` - The date (based on the last time the file was modified) the blog post was last updated.
+
+### STATIC_STYLE
+
+This is how you stylize your static content blocks.
+
+`define('STATIC_STYLE', '');`
+
+It converts the following shortcodes:
+
+* `{{content}}` - The contents of the static markdown file.
