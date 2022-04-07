@@ -1,5 +1,7 @@
 * [Home](https://github.com/septor/tumult/wiki/)
     * [Blog Posts](https://github.com/septor/tumult/wiki/Blog-Posts)
+* [Themes](https://github.com/septor/tumult/wiki/)
+    * [Styles](https://github.com/septor/tumult/wiki/Themes:-Styles)
 * [Services](https://github.com/septor/tumult/wiki/Services)
     * [Twitter](https://github.com/septor/tumult/wiki/Service:-Twitter)
     * [Last.fm](https://github.com/septor/tumult/wiki/Service:-Last.fm)
